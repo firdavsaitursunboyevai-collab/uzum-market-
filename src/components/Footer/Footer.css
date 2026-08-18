@@ -1,0 +1,29 @@
+.footer {
+  background-color: #f4f5f5;
+  padding: 40px 10px 20px 10px;
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-section h4 {
+  margin-bottom: 15px;
+  color: #212121;
+}
+.footer-section p {
+  color: #595b5c;
+  margin: 8px 0;
+  cursor: pointer;
+}
+.footer-copyright {
+  max-width: 1200px;
+  margin: 30px auto 0 auto;
+  border-top: 1px solid #e2e2e2;
+  padding-top: 15px;
+  text-align: center;
+  color: #8b8e99;
+}

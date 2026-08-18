@@ -1,0 +1,55 @@
+.banner-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: sans-serif;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.categories-menu {
+  display: flex;
+  gap: 20px;
+  padding: 12px 0;
+  font-size: 14px;
+  color: #595b5c;
+
+}
+.categories-menu span {
+  cursor: pointer;
+}
+
+.bold-cat {
+  font-weight: bold;
+  color: #1f2021;
+}
+
+
+.main-banner {
+  max-width: 1200px;
+
+  border-radius: 16px;
+
+}
+
+.banner-image {
+  width: 100%;
+
+}
+
+.mini-categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+.mini-card {
+  background-color: #f4f5f5;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+
+}
+
